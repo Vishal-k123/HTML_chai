@@ -1,0 +1,30 @@
+.navbar{
+    background-color: #313131;
+   width: 100%;
+    
+}
+ul{
+     display: flex;
+     justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+
+}
+.outer{
+    width: 400px;
+    height: 400px;
+    background-color: #000;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+   
+}

@@ -1,0 +1,16 @@
+*{
+    background-image: url("bg.jpg");
+    background-size: cover;
+    color: rgb(208, 49, 139);
+}
+div{
+    height: 300px;
+    width: 400px;
+    background-image: url("nature.jpg");
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    position: fixed;
+    right: 0px;
+    top: 50px;
+}

@@ -1,0 +1,41 @@
+#div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#div1{
+    height: 300px;
+    width: 100px;
+    background: #313131;
+    padding-top: 30px;
+  
+    
+}
+#div2{
+    height: 80px;
+    width: 80px;
+    background: red;
+    border-radius: 50%;
+    margin: 10px;
+}
+#div3{
+    height: 80px;
+    width: 80px;
+    background: yellow;
+    border-radius: 50%;
+    margin: 10px;
+}
+#div4{
+    height: 80px;
+    width: 80px;
+    background: green;
+    border-radius: 50%;
+    margin: 10px;
+}
+#div5{
+    height: 300px;
+    width: 10px;
+    background: brown;
+    margin-left: 5px;
+}

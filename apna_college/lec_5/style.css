@@ -1,0 +1,22 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: #313131;
+    color: #fff;
+    border: 2px solid chocolate;
+    border-radius: 3px;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    transition: all;
+    /* transform: rotate(45deg); */
+}
+div:hover{
+    background-color: red;
+    color: black;
+    transform: rotate(180deg);
+    transition: all ease-in 2s;
+}
+div:active{
+    background-color: green;
+}
